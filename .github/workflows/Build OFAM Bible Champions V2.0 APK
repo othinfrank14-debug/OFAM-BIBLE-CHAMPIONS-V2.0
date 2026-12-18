@@ -1,4 +1,3 @@
-
 name: Build OFAM Bible Champions V2.0 APK
 
 on:
@@ -29,10 +28,10 @@ jobs:
 
       - name: Build APK
         run: gradle assembleDebug
-        working-directory: ofam_v20
+        working-directory: OFAM-BIBLE-CHAMPIONS-V2.0/ofam_v20
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: OFAM-BIBLE-CHAMPIONS-V2.0-APK
-          path: ofam_v20/app/build/outputs/apk/debug/app-debug.apk
+          path: OFAM-BIBLE-CHAMPIONS-V2.0/ofam_v20/app/build/outputs/apk/debug/app-debug.apk
